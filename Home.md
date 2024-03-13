@@ -8,10 +8,10 @@
 
 ##  Divisão da Equipe
 - **Front-End/Protótipo**
-- Camila
-- Maria Eduarda
+   * Camila
+   * Maria Eduarda
 - **Back-End**
-- Germano
-- Cauã
-- Fernanda
+   * Germano
+   * Cauã
+   * Fernanda
 
